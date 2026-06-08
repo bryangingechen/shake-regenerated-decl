@@ -1,0 +1,5 @@
+name = "shakeRegeneratedDecl"
+defaultTargets = ["ShakeRegeneratedDecl"]
+
+[[lean_lib]]
+name = "ShakeRegeneratedDecl"
